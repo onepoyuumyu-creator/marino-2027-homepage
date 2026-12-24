@@ -1,0 +1,321 @@
+
+/* ===== 全体 ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #222;
+    font-family: "Yu Gothic", sans-serif;
+    background-color: #fff4c7;
+    background-image:
+        radial-gradient(#ff9b9b 1.5px, transparent 1.5px),
+        radial-gradient(#ffe45c 1.5px, transparent 1.5px);
+    background-size: 25px 25px;
+    background-position: 0 0, 12px 12px;
+    overflow-x: hidden;
+}
+
+/* ===== トップ ===== */
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    color: white;
+    background: linear-gradient(
+        120deg,
+        #e60033,
+        #ff7b00,
+        #e60033
+    );
+    border-bottom: 8px ridge gold;
+}
+
+.top-decoration {
+    font-size: 50px;
+    margin: 15px;
+}
+
+.welcome {
+    font-size: 18px;
+    color: #ffff00;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: clamp(32px, 7vw, 65px);
+    color: #fff500;
+    text-shadow: 4px 4px #9c0000;
+    letter-spacing: 5px;
+}
+
+.blinking {
+    animation: blink 0.6s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.3;
+    }
+}
+
+.rainbow-text {
+    font-size: clamp(30px, 4vw, 60px);
+    font-weight: bold;
+    animation: blink 0.6s infinite;
+    background: linear-gradient(
+        90deg,
+        yellow,
+        #00ffff,
+        yellow
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.year {
+    font-size: 60px;
+    font-weight: bold;
+    animation: blink 0.7s infinite;
+}
+
+/* ===== 横に流れる文字 ===== */
+
+.marquee {
+    padding: 12px 0;
+    color: yellow;
+    background-color: #80001e;
+    font-size: 21px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: marquee 5s linear infinite;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* ===== メニュー ===== */
+
+nav {
+    text-align: center;
+    padding: 20px 10px;
+    background-color: #ffdd55;
+    border-bottom: 4px dashed red;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px 12px;
+    padding: 8px 15px;
+    color: white;
+    background-color: #e60033;
+    border: 3px outset gold;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: blue;
+    transform: scale(1.1);
+}
+
+/* ===== メイン ===== */
+
+main {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 15px;
+}
+
+.content-box {
+    padding: 25px;
+    margin-bottom: 35px;
+    background-color: #fffdf0;
+    border: 5px double #e60033;
+    box-shadow: 5px 5px 0px #ffbb00;
+    text-align: center;
+}
+
+.content-box h2 {
+    color: #e60033;
+    font-size: 25px;
+    border-bottom: 3px dotted orange;
+    padding-bottom: 12px;
+}
+
+/* ===== 挨拶 ===== */
+
+.message-box {
+    background-color: #fff0b0;
+    padding: 20px;
+    border: 3px dashed #ff7700;
+    line-height: 2;
+    font-weight: bold;
+}
+
+.special-message {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* ===== おみくじ ===== */
+
+.omikuji-box {
+    background-color: #ffe6e6;
+}
+
+#omikuji-result {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 350px;
+    background-color: white;
+    color: #d00000;
+    border: 5px ridge gold;
+    font-size: 45px;
+    font-weight: bold;
+    min-height: 100px;
+}
+
+button {
+    padding: 15px 25px;
+    color: white;
+    background-color: #e60033;
+    border: 4px outset gold;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: blue;
+    transform: scale(1.08);
+}
+
+#omikuji-message {
+    font-weight: bold;
+    color: #a00000;
+}
+
+
+
+
+/* ===== フッター ===== */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: yellow;
+    background-color: #990033;
+    border-top: 8px ridge gold;
+    font-weight: bold;
+    line-height: 2;
+}
+
+/* ===== 花びらのアニメーション ===== */
+
+#floating-area {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.petal {
+    position: absolute;
+    top: -40px;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+    }
+}
+
+/* ===== スマートフォン対応 ===== */
+
+@media (max-width: 600px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .content-box {
+        padding: 15px;
+    }
+
+    nav a {
+        margin: 4px;
+        padding: 7px 10px;
+    }
+
+    .top-decoration {
+        font-size: 23px;
+    }
+}
+
+/* ===== パスワード画面 ===== */
+
+#password-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 20000;
+    background: repeating-linear-gradient(
+        45deg,
+        #ffffff 20px,
+        #ffffff 40px
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.password-box {
+    width: 100%;
+    max-width: 500px;
+    padding: 30px 20px;
+    text-align: center;
+    background: white;
+    border: 12px ridge rgba(255, 217, 0, 0);
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0);
+}
+
+.password-box h1 {
+    color: red;
+    text-shadow: 3px 3px yellow;
+}
+
+#site-password {
+    width: 90%;
+    padding: 15px;
+    font-size: 18px;
+    border: 4px ridge gold;
+    margin: 15px 0;
+}
+
+#password-button {
+    padding: 15px 30px;
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(10, 10, 0);
+    background: rgba(255, 0, 0, 0);
+    border: 6px ridge gold;
+    cursor: pointer;
+}
+
+#password-error {
+    color: red;
+    font-weight: bold;
+}

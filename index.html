@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>年賀状</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- パスワード画面 -->
+    <div id="password-screen">
+        <div class="password-box">
+            <input type="password" id="site-password" placeholder="合言葉を入力してください">
+            <button id="password-button"> 決定 </button>
+            <p id="password-error"></p>
+        </div>
+    </div>
+
+    <!-- サイト本体 -->
+    <div id="main-site">
+
+    <!-- ここから下は今までのサイト -->
+    <!-- 背景の装飾 -->
+    <div id="floating-area"></div>
+
+    <!-- トップ -->
+    <header>
+        <div class="top-decoration"> まりの </div>
+
+        <p class="welcome">★☆★ HAPPY NEW YEAR ★☆★</p>
+
+        <h1 class="blinking">謹賀新年！！！！</h1>
+
+        <div class="rainbow-text">
+            あけおめ！！
+        </div>
+
+        <p class="year">＼ 2027年もよろしくお願いします！ ／</p>
+
+       
+    </header>
+
+    
+    <!-- 動くメッセージ -->
+    <div class="marquee">
+        ★☆★ あけましておめでとう！！ ★☆★
+        今年もよろしくお願いします！！
+        🎍 謹賀新年 🎍
+    </div>
+
+
+    <main>
+
+        <!-- ご挨拶 -->
+        <section id="greeting" class="content-box">
+            <h2> 新年のご挨拶 </h2>
+
+            <div class="message-box">
+                <p>あけましておめでとうございます！！</p>
+                <p>新しい一年が始まったね！！</p>
+                <p>今年も楽しい一年にしようね！！</p>
+                <p>まりのにとって素晴らしい年になりますように！！</p>
+            </div>
+
+            <p class="special-message">
+                ★☆★ 今年もよろしくお願いします！！ ★☆★
+            </p>
+        </section>
+
+        <!-- おみくじ -->
+        <section id="omikuji" class="content-box omikuji-box">
+            <h2> おみくじ </h2>
+
+            
+
+            <div id="omikuji-result">
+                ？？？
+            </div>
+
+            <button id="draw-button">
+                 おみくじを引く
+            </button>
+
+            <p id="omikuji-message">
+                運命はあなたの手の中に！！
+            </p>
+        </section>
+
+
+        
+
+    </main>
+
+  </div>
+</body>
+</html>
