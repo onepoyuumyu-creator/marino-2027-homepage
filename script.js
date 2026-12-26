@@ -87,35 +87,4 @@ drawButton.addEventListener("click", function() {
 });
 
 
-/* ===== 花びらを降らせる ===== */
-
-const floatingArea = document.getElementById("floating-area");
-
-const petals = ["🌸", "🌺", "✨", "🎊", "❀"];
-
-function createPetal() {
-
-    const petal = document.createElement("span");
-
-    petal.classList.add("petal");
-
-    petal.textContent =
-        petals[Math.floor(Math.random() * petals.length)];
-
-    petal.style.left = Math.random() * 100 + "vw";
-
-    petal.style.fontSize =
-        (15 + Math.random() * 25) + "px";
-
-    petal.style.animationDuration =
-        (5 + Math.random() * 6) + "s";
-
-    floatingArea.appendChild(petal);
-
-    setTimeout(function() {
-        petal.remove();
-    }, 11000);
-
-}
-
 setInterval(createPetal, 700);
