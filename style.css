@@ -222,27 +222,7 @@ footer {
     line-height: 2;
 }
 
-/* ===== 花びらのアニメーション ===== */
 
-#floating-area {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 10;
-}
-
-.petal {
-    position: absolute;
-    top: -40px;
-    animation: fall linear forwards;
-}
-
-@keyframes fall {
-    to {
-        transform: translateY(110vh) rotate(720deg);
-    }
-}
 
 /* ===== スマートフォン対応 ===== */
 
